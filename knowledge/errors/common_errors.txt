@@ -1,0 +1,125 @@
+#Indexing Problems
+
+Data not indexing
+Events delayed indexing
+Wrong sourcetype detected
+Timestamp parsing failed
+Line breaking incorrect
+CRC skipping files
+Tailing processor stuck
+Parsing queue blocked
+Typing queue blocked
+Index queue blocked
+Fishbucket corruption
+Hot bucket stuck
+Warm bucket not rolling
+Frozen data early deletion
+Bucket fixup failed
+Replication factor not met
+Search factor not met
+Orphaned buckets detected
+Primary bucket not found
+Indexer acknowledgement timeout
+
+#Search Head / Distributed Search
+
+Search peer missing
+Search peer not reachable
+Captain election failed
+Captain not elected majority down
+Search not dispatched skipped
+Remote search timeout
+Knowledge bundle replication failed
+Dispatch directory full
+Artifact replication failed
+Scheduler lag detected
+Saved search skipped
+Search concurrency limit reached
+Subsearch produced too many results
+
+#Performance Issues
+
+High CPU indexer
+High CPU search head
+High memory usage splunkd
+Swap usage high
+I/O wait high
+Too many pipelines blocked
+ParsingQueue blocked=true
+IndexQueue blocked=true
+TypingQueue blocked=true
+Aggregation queue blocked
+Bloomfilter cache thrashing
+Searches waiting in queue
+Long running search
+Slow search execution
+Data model acceleration lagging
+KVStore high latency
+
+#Forwarder / Ingestion Issues
+
+Forwarder not sending data
+Forwarder queue full
+TCP output processor blocked
+SSL handshake failure forwarder
+Connection to indexer timed out
+Forwarder throttling activated
+AutoLB failed
+Indexer discovery failed
+Cooked data rejected
+Ack timeout forwarder
+
+#KVStore / Mongo Issues
+
+KVStore not reachable
+KVStore replication failed
+KVStore rollback detected
+KVStore high latency
+KVStore migration failed
+KVStore certificate expired
+KVStore out of sync
+KVStore too many open files
+Mongo timeout
+
+#Licensing Problems
+
+License violation warning
+Daily quota exceeded
+Stacked license expired
+Peer rejected license
+License master not reachable
+License usage spike detected
+
+#Authentication & Access
+
+User login failed
+LDAP bind failed
+SAML response invalid
+Authentication timeout
+User locked out
+Role mapping failed
+Capability missing
+Token expired
+Session invalid
+
+#Cluster Problems
+
+Indexer cluster degraded
+Peer in manual detention
+Rolling restart stuck
+Bucket replication pending
+Cluster bundle push failed
+Captain heartbeat lost
+Raft consensus failure
+Generation mismatch
+Peer version mismatch
+
+#Storage & Disk
+
+Disk full var directory
+Hot buckets cannot roll
+Thawed path missing
+Frozen path permission denied
+SmartStore cache miss storm
+Remote storage latency high
+Volume quota exceeded
